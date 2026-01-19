@@ -1,0 +1,38 @@
+# Local .terraform directories
+**/.terraform/*
+**/.terraform/
+**/.terraform.lock.hcl
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Sensitive variable files
+*.tfvars
+*.tfvars.json
+
+# Override files (local only)
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Plan files
+*.plan
+
+# CLI configuration files
+.terraformrc
+terraform.rc
+
+# IDE / editor junk
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
